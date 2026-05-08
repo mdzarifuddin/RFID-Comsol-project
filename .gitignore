@@ -1,0 +1,13 @@
+# COMSOL recovery / temp files
+*.mph.recovery
+*.lock
+*~
+
+# MS Office temp
+~$*.docx
+~$*.doc
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
